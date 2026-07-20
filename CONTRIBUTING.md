@@ -12,6 +12,12 @@ Add your skill to the end of the relevant category in `README.md`:
 - **[author/skill-name](https://github.com/author/repo/path)** - Short description of what it does
 ```
 
+If your skill doesn't have a public repository yet, add it without a link and mark it as unpublished. Move it once it's published:
+
+```markdown
+- **author/skill-name** _(local, unpublished)_ - Short description of what it does
+```
+
 ### Where to Add
 
 - **Development team skills**: If your team has an existing section (e.g. "Skills by Vercel Engineering Team"), add to the end of that section.
